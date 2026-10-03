@@ -18,7 +18,7 @@ I specialise in **AI-integrated products**, bringing LLM APIs (OpenAI, Claude, G
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white)](REPLACE_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nikhil-portfolio1.vercel.app/)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilthakur5555/)
 &nbsp;
@@ -91,7 +91,7 @@ I specialise in **AI-integrated products**, bringing LLM APIs (OpenAI, Claude, G
 <tbody>
 
 <tr>
-<td>☕ <a href="https://app.cafetria.in/"><b>Cafe Tria — Ordering Platform</b></a></td>
+<td>☕ <a href="https://app.cafetria.in/"><b>Cafe Tria Ordering Platform</b></a></td>
 <td>MERN + Razorpay + Twilio</td>
 <td>Online ordering with payments, auto-KOT to kitchen, admin & owner dashboards</td>
 </tr>
@@ -103,7 +103,7 @@ I specialise in **AI-integrated products**, bringing LLM APIs (OpenAI, Claude, G
 </tr>
 
 <tr>
-<td>🍽️ <a href="https://www.cafetria.in/"><b>Cafe Tria — Website</b></a></td>
+<td>🍽️ <a href="https://www.cafetria.in/"><b>Cafe Tria Website</b></a></td>
 <td>React + Tailwind + LLM API</td>
 <td>Animated brand site with an integrated AI chatbot</td>
 </tr>
