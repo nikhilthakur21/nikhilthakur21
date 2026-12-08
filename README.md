@@ -10,9 +10,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack MERN Developer** with **1.2 years of experience** delivering websites and web applications that businesses use daily. My work covers the full lifecycle: database design, REST APIs, responsive interfaces, payment integration, deployment, and domain setup.
+**Full Stack Developer | AI Integration (AI & LLM) | Building AI agents, RAG pipelines and LLM integrations with React.js, Next.js, Node.js**
 
-I specialise in **AI-integrated products**, bringing LLM APIs (OpenAI, Claude, Grok), custom chatbots, and prompt engineering into applications that are actually in production.
+I'm a Full Stack Developer (MERN) with 1.3 years of experience building fintech SaaS, web apps and websites that businesses use every day. My work covers the full lifecycle, from development and deployment to domain configuration and support.
+
+I specialise in AI-integrated products, bringing LLM APIs (OpenAI, Claude, Groq), AI agents and agentic workflows, RAG, chatbots and prompt engineering into applications that run in production. I'm currently working on a fintech working-capital intelligence SaaS for EPC companies.
 
 <br />
 
